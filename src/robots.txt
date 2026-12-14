@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://centro-memoria-sao-manoel.vercel.app/sitemap.xml
