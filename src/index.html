@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
@@ -29,7 +29,7 @@
 --zig:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='20'%3E%3Cpath d='M0 20L10 0l10 20L30 0l10 20' fill='none' stroke='%23f0b429' stroke-width='5'/%3E%3Cpath d='M0 20L10 0l10 20L30 0l10 20' fill='none' stroke='%23d2452b' stroke-width='5' transform='translate(0 10)'/%3E%3C/svg%3E")}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{font:19px/1.7 "Source Serif 4",Georgia,serif;color:var(--ink);background:var(--papel)}
+html,body{overflow-x:clip}body{font:19px/1.7 "Source Serif 4",Georgia,serif;color:var(--ink);background:var(--papel)}
 h1,h2,h3,.ui{font-family:Anybody,Impact,sans-serif;font-stretch:125%;line-height:1}
 a{color:inherit}img{max-width:100%;display:block}
 :focus-visible{outline:3px solid var(--ouro);outline-offset:3px}
@@ -165,7 +165,9 @@ header .soc{display:none}
 .com p{font-size:1rem;color:#fff}
 .tr p+p{margin-top:16px}
 .up{display:inline-block;margin-top:14px;color:#c5d4cc}
-@media(max-width:900px){.com{grid-template-columns:1fr}.com article{min-height:320px}.logo-hero{height:90px}}
+@media(max-width:900px){.com{grid-template-columns:1fr}.com article{min-height:320px}.logo-hero{height:90px}
+.hero h1 i:nth-child(2){font-size:.72em;line-height:1.08}
+.hero h1 i:nth-child(3){font-size:.68em;line-height:1.12}}
 @media(prefers-reduced-motion:reduce){.marq div{animation:none}}
 .rv{opacity:0;translate:0 34px;transition:opacity .8s ease,translate .8s ease;transition-delay:var(--d,0s)}
 .rv.in{opacity:1;translate:0 0}
@@ -205,7 +207,7 @@ dialog figcaption{padding-top:12px;font:600 1rem Anybody,sans-serif;font-stretch
 
 <header>
 <div class="wrap nav">
-<a class="brand" href="#inicio"><img class="logo" src="img/logo-raizes.png" alt="Logo do Centro de Memória Raízes de São Manoel" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2044%2044%27%3E%3Ccircle%20cx%3D%2722%27%20cy%3D%2722%27%20r%3D%2720%27%20fill%3D%27%2312332a%27%20stroke%3D%27%23f0b429%27%20stroke-width%3D%272.5%27/%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%23f0b429%27%20stroke-width%3D%272.4%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M22%2028V13%27/%3E%3Cpath%20d%3D%27M22%2019c-6%200-8-4-8-7%205%200%208%202%208%207z%27/%3E%3Cpath%20d%3D%27M22%2016c5%200%207-3%207-6-4%200-7%202-7%206z%27/%3E%3Cpath%20d%3D%27M22%2028l-6%206M22%2028v7M22%2028l6%206%27%20stroke%3D%27%23d2452b%27/%3E%3C/g%3E%3C/svg%3E'"><span style="color:#fff">Raízes <span>São Manoel</span></span></a>
+<a class="brand" href="#inicio"><img class="logo" src="img/logo-raizes.jpg" alt="Logo do Centro de Memória Raízes de São Manoel" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2044%2044%27%3E%3Ccircle%20cx%3D%2722%27%20cy%3D%2722%27%20r%3D%2720%27%20fill%3D%27%2312332a%27%20stroke%3D%27%23f0b429%27%20stroke-width%3D%272.5%27/%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%23f0b429%27%20stroke-width%3D%272.4%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M22%2028V13%27/%3E%3Cpath%20d%3D%27M22%2019c-6%200-8-4-8-7%205%200%208%202%208%207z%27/%3E%3Cpath%20d%3D%27M22%2016c5%200%207-3%207-6-4%200-7%202-7%206z%27/%3E%3Cpath%20d%3D%27M22%2028l-6%206M22%2028v7M22%2028l6%206%27%20stroke%3D%27%23d2452b%27/%3E%3C/g%3E%3C/svg%3E'"><span style="color:#fff">Raízes <span>São Manoel</span></span></a>
 <nav id="menu" aria-label="Principal"><ul>
 <li><a href="#quem-somos">Quem somos</a></li><li><a href="#historia">História</a></li><li><a href="#galeria">Galeria</a></li><li><a href="#projetos">Projetos</a></li><li><a href="#festival">Festival</a></li><li><a href="#comunidade">Comunidade</a></li><li><a href="#apoie">Apoie</a></li><li><a href="#contato">Contato</a></li>
 </ul></nav>
@@ -222,8 +224,8 @@ dialog figcaption{padding-top:12px;font:600 1rem Anybody,sans-serif;font-stretch
 <main>
 <section class="hero" id="inicio">
 <div class="wrap">
-<img class="logo-hero" src="img/logo-raizes.png" alt="Logo do Centro de Memória Raízes de São Manoel" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2044%2044%27%3E%3Ccircle%20cx%3D%2722%27%20cy%3D%2722%27%20r%3D%2720%27%20fill%3D%27%2312332a%27%20stroke%3D%27%23f0b429%27%20stroke-width%3D%272.5%27/%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%23f0b429%27%20stroke-width%3D%272.4%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M22%2028V13%27/%3E%3Cpath%20d%3D%27M22%2019c-6%200-8-4-8-7%205%200%208%202%208%207z%27/%3E%3Cpath%20d%3D%27M22%2016c5%200%207-3%207-6-4%200-7%202-7%206z%27/%3E%3Cpath%20d%3D%27M22%2028l-6%206M22%2028v7M22%2028l6%206%27%20stroke%3D%27%23d2452b%27/%3E%3C/g%3E%3C/svg%3E'">
-<h1><i>Memória é raiz.</i><i>Ancestralidade é caminho.</i><i>R-existência é futuro.</i></h1>
+<img class="logo-hero" src="img/logo-raizes.jpg" alt="Logo do Centro de Memória Raízes de São Manoel" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2044%2044%27%3E%3Ccircle%20cx%3D%2722%27%20cy%3D%2722%27%20r%3D%2720%27%20fill%3D%27%2312332a%27%20stroke%3D%27%23f0b429%27%20stroke-width%3D%272.5%27/%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%23f0b429%27%20stroke-width%3D%272.4%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M22%2028V13%27/%3E%3Cpath%20d%3D%27M22%2019c-6%200-8-4-8-7%205%200%208%202%208%207z%27/%3E%3Cpath%20d%3D%27M22%2016c5%200%207-3%207-6-4%200-7%202-7%206z%27/%3E%3Cpath%20d%3D%27M22%2028l-6%206M22%2028v7M22%2028l6%206%27%20stroke%3D%27%23d2452b%27/%3E%3C/g%3E%3C/svg%3E'">
+<h1><i>Memória é raiz.</i><i>Ancestralidade é caminho.</i><i>Reexistir é futuro.</i></h1>
 <div class="sub">
 <p>Centro de Memória Raízes Quilombola de São Manoel. Território de Jambuaçu, Moju, Pará.</p>
 <div style="display:flex;gap:14px;flex-wrap:wrap"><a class="btn gold" href="#quem-somos">Conheça o Centro</a><a class="btn" href="#apoie">Apoie a Associação</a></div>
@@ -231,7 +233,7 @@ dialog figcaption{padding-top:12px;font:600 1rem Anybody,sans-serif;font-stretch
 </div>
 <div class="band"></div>
 </section>
-<div class="marq" aria-hidden="true"><div><span>Memória</span>◆<span>Território</span>◆<span>Ancestralidade</span>◆<span>R-existência</span>◆<span>Memória</span>◆<span>Território</span>◆<span>Ancestralidade</span>◆<span>R-existência</span>◆<span>Memória</span>◆<span>Território</span>◆<span>Ancestralidade</span>◆<span>R-existência</span>◆<span>Memória</span>◆<span>Território</span>◆<span>Ancestralidade</span>◆<span>R-existência</span>◆<span>Memória</span>◆<span>Território</span>◆<span>Ancestralidade</span>◆<span>R-existência</span>◆<span>Memória</span>◆<span>Território</span>◆<span>Ancestralidade</span>◆<span>R-existência</span>◆</div></div>
+<div class="marq" aria-hidden="true"><div><span>Memória</span>◆<span>Território</span>◆<span>Ancestralidade</span>◆<span>Reexistência</span>◆<span>Memória</span>◆<span>Território</span>◆<span>Ancestralidade</span>◆<span>Reexistência</span>◆<span>Memória</span>◆<span>Território</span>◆<span>Ancestralidade</span>◆<span>Reexistência</span>◆<span>Memória</span>◆<span>Território</span>◆<span>Ancestralidade</span>◆<span>Reexistência</span>◆<span>Memória</span>◆<span>Território</span>◆<span>Ancestralidade</span>◆<span>Reexistência</span>◆<span>Memória</span>◆<span>Território</span>◆<span>Ancestralidade</span>◆<span>Reexistência</span>◆</div></div>
 
 <section class="wrap">
 <div class="tres">
@@ -247,7 +249,7 @@ dialog figcaption{padding-top:12px;font:600 1rem Anybody,sans-serif;font-stretch
 <h2>Memória que se vive, se partilha e se defende.</h2>
 <p>O Centro é uma organização comunitária, coordenada majoritariamente por mulheres e juventudes, comprometida com as identidades, as memórias e os modos de vida quilombolas.</p>
 <p>Nascido da iniciativa da juventude de São Manoel, entende a memória como patrimônio vivo: construído no cotidiano, nas lutas, nos saberes ancestrais e na relação com o território. Não é um museu clássico. É um espaço vivo, feito em mutirão.</p>
-<blockquote>“Nossa memória é raiz, nossa ancestralidade é caminho, nossa r-existência é futuro.”</blockquote>
+<blockquote>“Nossa memória é raiz, nossa ancestralidade é caminho, nossa reexistência é futuro.”</blockquote>
 </div>
 <figure class="print"><img src="https://centro-memoria-sao-manoel.vercel.app/img/memoria-que-se-vive-se-partilha-e-se-defende.png" alt="Crianças, jovens e adultos reunidos em uma atividade comunitária diante de tecidos e símbolos quilombolas." loading="lazy" decoding="async"><figcaption>Atividade comunitária no Centro, São Manoel</figcaption></figure>
 </div>
@@ -398,7 +400,7 @@ dialog figcaption{padding-top:12px;font:600 1rem Anybody,sans-serif;font-stretch
 <div class="wrap">
 <div class="fgrid">
 <div>
-<img class="logo-foot" src="img/logo-raizes.png" alt="Logo Raízes de São Manoel" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2044%2044%27%3E%3Ccircle%20cx%3D%2722%27%20cy%3D%2722%27%20r%3D%2720%27%20fill%3D%27%2312332a%27%20stroke%3D%27%23f0b429%27%20stroke-width%3D%272.5%27/%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%23f0b429%27%20stroke-width%3D%272.4%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M22%2028V13%27/%3E%3Cpath%20d%3D%27M22%2019c-6%200-8-4-8-7%205%200%208%202%208%207z%27/%3E%3Cpath%20d%3D%27M22%2016c5%200%207-3%207-6-4%200-7%202-7%206z%27/%3E%3Cpath%20d%3D%27M22%2028l-6%206M22%2028v7M22%2028l6%206%27%20stroke%3D%27%23d2452b%27/%3E%3C/g%3E%3C/svg%3E'">
+<img class="logo-foot" src="img/logo-raizes.jpg" alt="Logo Raízes de São Manoel" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2044%2044%27%3E%3Ccircle%20cx%3D%2722%27%20cy%3D%2722%27%20r%3D%2720%27%20fill%3D%27%2312332a%27%20stroke%3D%27%23f0b429%27%20stroke-width%3D%272.5%27/%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%23f0b429%27%20stroke-width%3D%272.4%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M22%2028V13%27/%3E%3Cpath%20d%3D%27M22%2019c-6%200-8-4-8-7%205%200%208%202%208%207z%27/%3E%3Cpath%20d%3D%27M22%2016c5%200%207-3%207-6-4%200-7%202-7%206z%27/%3E%3Cpath%20d%3D%27M22%2028l-6%206M22%2028v7M22%2028l6%206%27%20stroke%3D%27%23d2452b%27/%3E%3C/g%3E%3C/svg%3E'">
 <h3 class="ui">Raízes de São Manoel</h3>
 <p>Não somos apenas guardiões de um passado. Somos sementes de memória, cultura e resistência, fazendo do presente um território de continuidade das lutas de nossos ancestrais.</p>
 <div class="soc" style="margin-top:20px">
